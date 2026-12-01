@@ -277,3 +277,11 @@ h1,h2,h3,h4 { color: inherit; }
   .mariachitos-navbar nav a { padding: 12px 4px; font-size: 14px; }
 }
 @media (max-width: 380px) { .mariachitos-navbar .logo { flex-basis: 200px; width: 200px; } }
+
+/* El acceso a la academia se adapta al ancho real de la tarjeta. */
+.tarjeta{container-type:inline-size}
+.boton-demo{width:100%;max-width:100%;min-width:0;gap:12px;padding:14px 18px;min-height:72px;font-size:clamp(14px,5cqi,24px);line-height:1.2;white-space:normal;text-align:center}
+.boton-demo-texto{min-width:0;flex:1;overflow-wrap:normal}
+.boton-demo .play{width:42px;height:42px;flex:0 0 42px}
+.boton-demo .play:after{border-left-width:17px;border-top-width:12px;border-bottom-width:12px}
+@media(max-width:400px){.boton-demo{padding:12px;gap:9px}.boton-demo .play{width:36px;height:36px;flex-basis:36px}}
