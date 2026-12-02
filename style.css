@@ -23,7 +23,7 @@ body { margin: 0; color: var(--azul); font-family: 'Montserrat', Arial, sans-ser
   flex: 0 0 290px;
   width: 290px;
   height: 80px;
-  background: url('img/logotipo-01.png') no-repeat center / contain;
+  background: url('img/logotipo-01.webp') no-repeat center / contain;
 }
 nav { display: flex; align-items: center; gap: clamp(24px, 3.2vw, 65px); }
 nav a { text-decoration: none; font-size: clamp(12px, .95vw, 18px); font-weight: 800; color: #191b29; white-space: nowrap; }
@@ -34,7 +34,7 @@ a:focus-visible { outline: 3px solid var(--azul); outline-offset: 5px; }
   position: relative;
   min-height: 710px;
   height: clamp(710px, 44vw, 1050px);
-  background: url('img/heroAcamari.png') no-repeat right center / cover;
+  background: url('img/heroAcamari.webp') no-repeat right center / cover;
   padding: clamp(65px, 6.2vw, 140px) 7.1% 32px;
   display: flex;
   align-items: center;
@@ -113,7 +113,7 @@ h1 { margin: 0; font-size: clamp(38px, 3.35vw, 80px); font-weight: 900; letter-s
     display: block;
     width: 100%;
     aspect-ratio: 4 / 3;
-    background: url('img/heroAcamari.png') no-repeat 94% center / cover;
+    background: url('img/heroAcamari.webp') no-repeat 94% center / cover;
   }
 }
 
